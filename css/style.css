@@ -1,18 +1,16 @@
-/* =========================================================
-   style.css - shared stylesheet for all five pages
-   ========================================================= */
-
 /* ---------- Colors and fonts ---------- */
 :root {
-  --bg-page: #f8f6f2;
-  --bg-card: #ffffff;
-  --bg-soft: #efece6;
-  --text-main: #1e293b;
-  --text-muted: #52606d;
-  --accent: #2d5a4c;
-  --accent-dark: #214439;
-  --accent-warm: #c86d51;
-  --border-color: #dcd7cd;
+  color-scheme: dark;           /* keeps form fields dark */
+  --bg-page: #0d0d0d;
+  --bg-card: #171717;
+  --bg-soft: #232323;
+  --text-main: #f5f5f5;
+  --text-muted: #b3b3b3;
+  --accent: #ffd23f;
+  --accent-dark: #e6b800;
+  --accent-warm: #ffd23f;       /* the small label above your name */
+  --on-accent: #0d0d0d;         /* black text on anything yellow */
+  --border-color: #3a3a3a;
   --font-sans: "Plus Jakarta Sans", Arial, sans-serif;
   --font-serif: "Lora", Georgia, serif;
 }
@@ -152,13 +150,13 @@ p {
 
 .nav-links a:hover {
   background-color: var(--bg-soft);
-  color: var(--accent-dark);
+  color: var(--accent);
   text-decoration: none;
 }
 
 .nav-links a.active {
   background-color: var(--accent);
-  color: #ffffff;
+  color: var(--on-accent);
 }
 
 /* ---------- Page title banner (About, Projects, Gallery, Contact) ---------- */
@@ -187,7 +185,7 @@ p {
 
 .btn-primary {
   background-color: var(--accent);
-  color: #ffffff;
+  color: var(--on-accent);
 }
 
 .btn-primary:hover {
@@ -204,7 +202,7 @@ p {
 
 .btn-secondary:hover {
   background-color: var(--accent);
-  color: #ffffff;
+  color: var(--on-accent);
   text-decoration: none;
 }
 
@@ -260,7 +258,7 @@ p {
   flex-wrap: wrap;
 }
 
-/* Image sits on the right side on laptops */
+/* Image sits on the right side on laptop (the GIF in home screen) */
 .hero-media {
   flex: 1;
   display: flex;
@@ -273,7 +271,7 @@ p {
   height: auto;
   border-radius: 10px;
   border: 1px solid var(--border-color);
-  box-shadow: 0 8px 24px rgba(30, 41, 59, 0.08);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
 }
 
 /* ---------- About page ---------- */
@@ -312,7 +310,7 @@ p {
 .card:hover {
   transform: translateY(-4px);
   border-color: var(--accent);
-  box-shadow: 0 10px 22px rgba(30, 41, 59, 0.08);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.5);
 }
 
 .card img {
@@ -336,7 +334,7 @@ p {
   display: inline-block;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--accent-dark);
+  color: var(--accent);
   background-color: var(--bg-soft);
   padding: 0.3rem 0.7rem;
   border-radius: 4px;
@@ -362,7 +360,7 @@ table {
 
 thead th {
   background-color: var(--accent);
-  color: #ffffff;
+  color: var(--on-accent);
   text-align: left;
   padding: 1rem 1.1rem;
   font-weight: 600;
@@ -473,7 +471,12 @@ select:focus,
 textarea:focus {
   outline: none;
   border-color: var(--accent);
-  background-color: #ffffff;
+  background-color: var(--bg-soft);
+}
+
+select option {
+  background-color: var(--bg-card);
+  color: var(--text-main);
 }
 
 textarea {
@@ -496,7 +499,7 @@ textarea {
 
 .info-list li {
   padding: 0.85rem 0;
-  border-bottom: 1px solid var(--bg-soft);
+  border-bottom: 1px solid var(--border-color);
   color: var(--text-muted);
   font-size: 1.1rem;
 }
@@ -516,8 +519,8 @@ textarea {
 
 /* ---------- Footer ---------- */
 #site-footer {
-  background-color: var(--text-main);
-  color: #e2e8f0;
+  background-color: var(--accent);
+  color: var(--on-accent);
   padding: 1.75rem 0;
   margin-top: auto;
 }
@@ -531,7 +534,7 @@ textarea {
 }
 
 #site-footer p {
-  color: #cbd5e1;
+  color: var(--on-accent);
   margin-bottom: 0;
   font-size: 0.9rem;
 }
