@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Ralph Robante | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Shared Site Header and Navigation -->
+  <header id="site-header">
+    <div class="container">
+      <a href="index.html" class="site-brand">Personal <span>Profile</span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Projects</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Title Banner -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact Me</h1>
+        <p>Have a question about a school project, collaboration, or simple static website layout? Send a message below.</p>
+      </div>
+    </section>
+
+    <!-- Contact Form and Details -->
+    <section class="section-block">
+      <div class="container contact-layout">
+        <!-- HTML-only Contact Form -->
+        <form id="contact-form" action="#" method="post">
+          <h2>Send a Message</h2>
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name" placeholder="e.g., Juan Dela Cruz" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-type">Reason for Reaching Out</label>
+            <select id="inquiry-type" name="inquiry-type" required>
+              <option value="">-- Select a topic --</option>
+              <option value="portfolio">Portfolio Feedback</option>
+              <option value="website-project">Small Business Website Inquiry</option>
+              <option value="study-collab">Class or Study Collaboration</option>
+              <option value="other">Other Question</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+
+        <!-- Direct Contact Information -->
+        <aside class="contact-info">
+          <h2>Contact Details</h2>
+          <p>You can also reach me directly through the details below on weekdays after class hours.</p>
+          <ul class="info-list">
+            <li>
+              <strong>Address</strong>
+              Tagbilaran City, Bohol 6300
+            </li>
+            <li>
+              <strong>Email</strong>
+              jr@hnu.edu.ph
+            </li>
+            <li>
+              <strong>Phone</strong>
+              +63 900 000 0000
+            </li>
+            <li>
+              <strong>Availability</strong>
+              Monday to Friday, 7:00 PM - 10:00 PM
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer -->
+  <footer id="site-footer">
+    <div class="container">
+      <p>&copy; 2026 John Ralph Robante. Built with consistency and passion for Networking.</p>
+    </div>
+  </footer>
+</body>
+</html>
